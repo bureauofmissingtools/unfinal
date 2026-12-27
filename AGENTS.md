@@ -39,6 +39,8 @@ https://github.com/bureauofmissingtools/.github/blob/main/README.md
 
 # Unfinal
 
+Track work in the [Unfinal initiative](https://linear.app/missing-tools/initiative/unfinal-aafcc3b3f989) in Linear.
+
 Anti-draft public live-writing tool for fighting perfectionism: if text exists, it is already out there.
 
 ## Product
